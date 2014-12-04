@@ -15,7 +15,7 @@ Tells the view whether to automatically crop the image so to center an eventuall
 
 #### Face Detection Activation Flags
 
-Sets the flags indicating in which situation to activate the face detection (0 means always).
+Sets the flags indicating in which situation to activate the face detection (`0` means always).
 Possible values regards the aspect ratio of the source image, that is, if the height is greater than the width (`portraitImage`), the width is greater than the height (`landscapeImage`) or they are equals (`squareImage`). Note that the flags can be composed with `|` in the XML or with `&` in Java.
 Note also that, in case the center face attribute is `false`, the flags will be ignored.
 
@@ -76,7 +76,7 @@ Note that this attribute is useless if no animation is set (see below).
 
 #### Pre/Post Matrix Activation
 
-Sets the flags indicating in which situation to activate the post matrix (0 means always).
+Sets the flags indicating in which situation to activate the post matrix (`0` means always).
 Possible values regards the aspect ratio of the source image, that is, if the height is greater than the width (`portraitImage`), the width is greater than the height (`landscapeImage`) or they are equals (`squareImage`), and wether a face has been detected (`ifFace`) or not (`ifNoFace`). Note that the flags can be composed with `|` in the XML or with `&` in Java.
 Note also that, in case the center face attribute is `false`, the flags will be respected anyway.
 
