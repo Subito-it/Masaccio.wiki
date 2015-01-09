@@ -107,3 +107,12 @@ Tells the widget to cyclically restart the animation between the pre and post ma
 - XML Attribute: `masaccio:cyclic_animation` 
 - Method: `MasaccioImageView.setCyclicAnimation(boolean)`  
 - Default value: `false` 
+
+#### Minimum face detection confidence 
+
+Tells the widget to ignore the faces with confidence detection level less than the given value.
+
+- XML Attribute: `masaccio:min_confidence` 
+- Method: `MasaccioImageView.setMinConfidence(float)`  
+- Default value: `0`
+- Valid values: `0-1` 
